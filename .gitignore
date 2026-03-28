@@ -1,0 +1,43 @@
+# .gitignore for .NET (C#)
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Log]s/
+[Tt]est[Rr]esults/
+
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.doccache
+
+## Rider (JetBrains)
+.idea/
+*.sln.DotSettings.user
+
+## OS-generated files
+[Tt]humbs.db
+ehthumbs.db
+Desktop.ini
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+
+## Backup
+*.bak
+*.tmp
+
+##Test data
+Test Data/
